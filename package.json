@@ -1,0 +1,20 @@
+{
+  "name": "narrative-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bot.js",
+ "scripts": {
+  "start": "node bot.js"
+}
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.90.0",
+    "axios": "^1.15.0",
+    "dotenv": "^17.4.2",
+    "openai": "^6.34.0",
+    "telegraf": "^4.16.3"
+  }
+}
